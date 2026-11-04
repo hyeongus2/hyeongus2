@@ -8,7 +8,7 @@
 
 | 프로젝트 | 구현과 역할 | 자료 |
 |---|---|---|
-| 언어 지시 기반 로봇 조작 | 음성 지시·영상 인식·작업 계획을 ROS2 주행과 로봇팔 명령으로 연결. 한 학기 실습을 통합해 종합 시연 | [코드](https://github.com/hyeongus2/language-guided-robot-manipulation) · [ArUco 실습](https://drive.google.com/file/d/1jFSeSVtTVsvS1iWjP8NCCWp-PvL8udkh/view) · [RL 실습](https://drive.google.com/file/d/1RbyEvCyg_KMFjWTKeGe2Cddf7d9G8XIx/view) |
+| 언어 지시 기반 로봇 조작 | 음성 지시·영상 인식·작업 계획을 ROS2 주행과 로봇팔 명령으로 연결. 한 학기 실습을 통합해 시연했고, 물체 집기는 끝까지 안정시키지 못해 정해 둔 동작으로 대신함 | [코드](https://github.com/hyeongus2/language-guided-robot-manipulation) · [ArUco 실습](https://drive.google.com/file/d/1jFSeSVtTVsvS1iWjP8NCCWp-PvL8udkh/view) · [RL 실습](https://drive.google.com/file/d/1RbyEvCyg_KMFjWTKeGe2Cddf7d9G8XIx/view) |
 | Raspberry Pi 음성·TinyML | 직접 수집한 음성으로 호출어 모델 학습·TFLite 변환·Pi 추론. 음성 분석과 파형 모델의 크기·지연 비교 | [코드·실험](https://github.com/hyeongus2/raspberry-pi-audio-ml) |
 | RISC-V CPU·디지털 회로 | Verilog로 ALU, CPU, pipeline, cache를 구현하고 디지털 회로·FSM 설계 | [코드·설계](https://github.com/hyeongus2/systems-algorithms-labs) |
 | Task Vector Prediction | 초기 미세조정 궤적으로 후반의 task vector를 예측하는 KAIRI 연구. 학습·분석 코드와 실험 구성 | [연구 코드](https://github.com/hyeongus2/task-vector-prediction) |
